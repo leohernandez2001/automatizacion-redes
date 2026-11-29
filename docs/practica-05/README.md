@@ -1,4 +1,4 @@
-##Práctica 05. *Mi primer scprit en Python para la automatización de redes*
+## Práctica 05. *Mi primer scprit en Python para la automatización de redes*
 ---
 * *1. Objetivo*
 
