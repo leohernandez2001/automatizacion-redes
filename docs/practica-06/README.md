@@ -83,13 +83,16 @@ Los archivos se encuentran en la carpeta *scr/practica_06/*
 Para ejecutar cada script desde la terminal de Visual Studio Code se utilizan los siguientes comandos:
 
 **Topología 1**
-py -3.12 scr/practica_06/topologia_1_routers.py
+
+*py -3.12 scr/practica_06/topologia_1_routers.py*
 
 **Topología 2**
-py -3.12 src/practica_06/topologia_2_lan.py
+
+*py -3.12 src/practica_06/topologia_2_lan.py*
 
 **Topología 3**
-py -3.12 scr/practica_06/topologia_3_dos_redes.py
+
+*py -3.12 scr/practica_06/topologia_3_dos_redes.py*
 
 Se utiliza Python 3.12 porque incluye la biblioteca telnetlib, necesaria para ejecutar los scripts de esta práctica.
 
