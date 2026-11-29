@@ -9,12 +9,12 @@ El objetivo de esta práctica es utilizar Python para automatizar tareas de conf
 Para realizar la práctica se utilizaron las siguientes herramientas:
 
 * **GNS3**: para diseñar y simular las topologías de red.
-* **Cisco IOSv**:
-* **VPCS**:
-* **Python 3.12**:
-* **Telnetlib**:
-* **Visual Studio Code**:
-* **Git y GitHub**:
+* **Cisco IOSv**: para configurar los routers.
+* **VPCS**: para simular equipos finales.
+* **Python 3.12**: para ejecutar los scripts de automatización.
+* **Telnetlib**: biblioteca utilizada para establecer conexiones Telnet.
+* **Visual Studio Code**: para desarrollar y ejecutar los scripts.
+* **Git y GitHub**: para almacenar y compartir los archivos del proyecto.
 
 *3. Desarrollo de las topologías*
 
