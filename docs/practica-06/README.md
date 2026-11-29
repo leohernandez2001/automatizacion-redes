@@ -26,4 +26,7 @@ El script topología_1_routers.py establece una conexión con el Router 1 y ejec
 
 *Direcciones IP principales*
 
-|Router 1|GigabitEthernet 0/0|192.168.10.1 / 30||Router 2|GigabitEthernet 0/1|192.168.10.2 / 30|
+| **Router 1** | GigabitEthernet 0/0 | 192.168.10.1 / 30 |
+| ----- | ----- | ----- |
+| **Router 2** | GigabitEthernet 0/1 | 192.168.10.2 / 30 |
+
