@@ -9,7 +9,7 @@
 * Marco Salazar Sanchez
 * Monica Vianey Valle Lucio
 
-**Materia:** Administración de Infraestructura Digital 1
+**Materia:** Administración de Infraestructura Digital I
 
 ---
 ## Práctica 01 – Preparación de la estación de automatización
