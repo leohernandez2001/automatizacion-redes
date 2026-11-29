@@ -1,6 +1,6 @@
 ## Práctica 6. *Más scripts en Python para la automatización de redes*
 
-*1. Objetivo*
+*1. Objetiv*
 
 El objetivo de esta práctica es utilizar Python para automatizar tareas de configuración y consulta en dispositivos de red mediante conexiones Telnet. Se busca establecer comunicación con los routers, ejecutar comandos desde un script y obtener información sobre el estado de las interfaces, la configuración y las tablas de enrutamiento.
 
