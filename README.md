@@ -66,3 +66,7 @@ Relación con el proyecto integrador:
 Esta práctica representa un avance en el desarrollo del proyecto integrador Sistema de automatización y gestión de infraestructura de red, ya que permite pasar de representar la información de los dispositivos mediante Python a interactuar directamente con ellos para enviar configuraciones y comprobar los cambios realizados.
 
 ---
+## Práctica 6 - Más scripts en Python para la automatización de redes.
+
+**Fecha:** 24 de noviembre de 2026  
+**Estado:** Completada.
