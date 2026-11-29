@@ -7,7 +7,7 @@ El objetivo de esta práctica es utilizar Python para automatizar tareas de conf
 ---
 *2. Herramientas utilizadas*
 
-Para realizar la práctica se utilizaron las siguientes herramientas:
+Para realizar la práctica, se utilizaron las siguientes herramientas:
 
 * **GNS3**: para diseñar y simular las topologías de red.
 * **Cisco IOSv**: para configurar los routers.
