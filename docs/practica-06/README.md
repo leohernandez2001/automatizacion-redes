@@ -24,6 +24,8 @@ Para realizar la práctica se utilizaron las siguientes herramientas:
 
 En esta topología se configuraron dos routers conectados entre sí. Se asignaron direcciones IP a las interfaces correspondientes y se habilitó el acceso Telnet para permitir la comunicación con el dispositivo.
 
+![Topología 1](evidencias/topología%201/Topologia1.png)
+
 El script topología_1_routers.py establece una conexión con el Router 1 y ejecuta comandos para consultar el estado de las interfaces y su configuración.
 
 *Direcciones IP principales*
@@ -35,6 +37,8 @@ El script topología_1_routers.py establece una conexión con el Router 1 y ejec
 ***Topología 2. Red LAN***
 
 Esta topología está formada por un router, un switch Ethernet y una PC. Se configuró una red local para permitir la comunicación entre los dispositivos.
+
+![Topología 2](evidencias/topología%202/Topologia2.png)
 
 El script topología_2_lan.py se concecta al Router 2 mediante Telnet y consulta el estado de sus interfaces, la configuración y la tabla de enrutamiento.
 
@@ -48,6 +52,8 @@ El script topología_2_lan.py se concecta al Router 2 mediante Telnet y consulta
 ***Topología 3. Un router con dos redes LAN***
 
 En esta topología se utilizó un router conectado a dos switches, cada uno con una computadora. Se configuraron dos redes LAN independientes y se realizaron pruebas para comprobar la comunicación entre los equipos.
+
+![Topología 3](evidencias/topología%203/Topologia3.png)
 
 El scrip topología_3_dos_redes.py permite conectarse al Router 3 mediante Telnet y consultar el estado de las interfaces, su configuración y la tabla de enrutamiento.
 
