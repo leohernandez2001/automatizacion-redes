@@ -4,6 +4,7 @@
 
 El objetivo de esta práctica es utilizar Python para automatizar tareas de configuración y consulta en dispositivos de red mediante conexiones Telnet. Se busca establecer comunicación con los routers, ejecutar comandos desde un script y obtener información sobre el estado de las interfaces, la configuración y las tablas de enrutamiento.
 
+
 *2. Herramientas utilizadas*
 
 Para realizar la práctica se utilizaron las siguientes herramientas:
@@ -15,6 +16,7 @@ Para realizar la práctica se utilizaron las siguientes herramientas:
 * **Telnetlib**: biblioteca utilizada para establecer conexiones Telnet.
 * **Visual Studio Code**: para desarrollar y ejecutar los scripts.
 * **Git y GitHub**: para almacenar y compartir los archivos del proyecto.
+
 
 *3. Desarrollo de las topologías*
 
@@ -58,6 +60,7 @@ El scrip topología_3_dos_redes.py permite conectarse al Router 3 mediante Telne
 | **PC1** | 192.168.30.10 / 24 | 192.168.30.1 |
 | **PC2** | 192.168.40.10 / 24 | 192.168.40.1 |
 
+
 *4. Funcionamiento de los scripts*
 
 Los tres scripts utilizan la biblioteca telnetlib para automatizar la comunicación con los routers.
@@ -90,11 +93,13 @@ py -3.12 scr/practica_06/topologia_3_dos_redes.py
 
 Se utiliza Python 3.12 porque incluye la biblioteca telnetlib, necesaria para ejecutar los scripts de esta práctica.
 
+
 *6. Pruebas realizadas*
 
 Durante el desarrollo se realizaron pruebas de conectividad mediante comandos ping y se verificó que el puerto 23 estuviera disponible para las conexiones Telnet.
 
 También se ejecutaron los scripts desde Visual Studio Code para comprobar que los routers respondieran correctamente a los comandos enviados y mostraran la información solicitada.
+
 
 *7. Problemas y soluciones*
 
@@ -111,6 +116,7 @@ Durante la práctica se presentaron algunas dificultades:
 Las capturas de pantalla de las topologías, las pruebas de conectividad y la ejecución de los scripts se almacenan en la carpeta:
 
 docs/practica_06/evidencias/
+
 
 *9. Conclusión*
 
