@@ -4,7 +4,7 @@
 
 El objetivo de esta práctica es utilizar Python para automatizar tareas de configuración y consulta en dispositivos de red mediante conexiones Telnet. Se busca establecer comunicación con los routers, ejecutar comandos desde un script y obtener información sobre el estado de las interfaces, la configuración y las tablas de enrutamiento.
 
-
+---
 *2. Herramientas utilizadas*
 
 Para realizar la práctica se utilizaron las siguientes herramientas:
@@ -17,7 +17,7 @@ Para realizar la práctica se utilizaron las siguientes herramientas:
 * **Visual Studio Code**: para desarrollar y ejecutar los scripts.
 * **Git y GitHub**: para almacenar y compartir los archivos del proyecto.
 
-
+---
 *3. Desarrollo de las topologías*
 
 ***Topología 1. Dos routers***
@@ -60,7 +60,7 @@ El scrip topología_3_dos_redes.py permite conectarse al Router 3 mediante Telne
 | **PC1** | 192.168.30.10 / 24 | 192.168.30.1 |
 | **PC2** | 192.168.40.10 / 24 | 192.168.40.1 |
 
-
+---
 *4. Funcionamiento de los scripts*
 
 Los tres scripts utilizan la biblioteca telnetlib para automatizar la comunicación con los routers.
@@ -75,7 +75,7 @@ De manera general, realizan las siguientes acciones:
   6. Reciben y muestran los resultados en la terminal.
   7. Cierran la conexión Telnet.
 
-
+---
 *5. Ejecución de los scripts*
 
 Los archivos se encuentran en la carpeta *scr/practica_06/*
@@ -96,14 +96,14 @@ Para ejecutar cada script desde la terminal de Visual Studio Code se utilizan lo
 
 Se utiliza Python 3.12 porque incluye la biblioteca telnetlib, necesaria para ejecutar los scripts de esta práctica.
 
-
+---
 *6. Pruebas realizadas*
 
 Durante el desarrollo se realizaron pruebas de conectividad mediante comandos ping y se verificó que el puerto 23 estuviera disponible para las conexiones Telnet.
 
 También se ejecutaron los scripts desde Visual Studio Code para comprobar que los routers respondieran correctamente a los comandos enviados y mostraran la información solicitada.
 
-
+---
 *7. Problemas y soluciones*
 
 Durante la práctica se presentaron algunas dificultades:
@@ -113,14 +113,14 @@ Durante la práctica se presentaron algunas dificultades:
 * Acceso Telnet: se configuraron las líneas VTY, las contraseñas y el transporte Telnet en los routers.
 * Pruebas de comunicación: se utilizaron comandos ping y Test-NetConnection para comprobar la conectividad y disponibilidad del puerto 23.
 
-
+---
 *8. Evidencias*
 
 Las capturas de pantalla de las topologías, las pruebas de conectividad y la ejecución de los scripts se almacenan en la carpeta:
 
 docs/practica_06/evidencias/
 
-
+---
 *9. Conclusión*
 
 La práctica permitió comprender cómo utilizar Python para automatizar tareas en dispositivos de red mediante Tenlent. A través de las tres topologías se realizaron configuraciones y consultas en los routers, comprobando que los scripts pueden facilitar tareas que normalmente se ejecutan de forma manual. También se reforzaron los conocimientos sobre direccionamiento IP, conctividad y administración de redes.
