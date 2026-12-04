@@ -1,4 +1,4 @@
-Práctica 7-8: Gestión de datos, API REST y pruebas unitarias
+## Práctica 7-8: **Gestión de datos, API REST y pruebas unitarias**
 
 
 1. Objetivo de la práctica
@@ -9,6 +9,8 @@ Implementar la gestión estructurada de un inventario de dispositivos de red en 
   *data/dispositivos.json*
 
 Se recolectó la información de las tres topologías de red simuladas en GNS3, integrando routers Cisco IOSv, switches Ethernet, hosts VPCS y nodos Cloud1 por cada topología, para un total de 13 registros con identificador único (id), nombre, tipo, ip, estado y metadatos descriptivos (topologia, consola y descripción)
+
+---
 
 | ID | Nombre | Topología | Tipo | Dirección IP | Estado | Contexto |
 | ----- | ----- | ----- | ---- | ---- | --- | --- |
@@ -26,9 +28,11 @@ Se recolectó la información de las tres topologías de red simuladas en GNS3, 
 | 12 | PC2 | Topología 3 | VPCS | 0.0.0.0 | Activo | Host VPCS sin IP configurada conectado a Switch2 |
 | 13 | Cloud1 | Topología 3 | Cloud | N/A | Activo | Nodo de nube en GNS3 sin consola |
 
+
+---
 3. Exploración y comparación de formatos (JSON, YAML y XML)
 
-Representación de un dispositivo (Router1)
+Representación de un dispositivo (Router1):
 
 **JSON**
 
@@ -42,43 +46,46 @@ Representación de un dispositivo (Router1)
 
  ![XML](evidencias/XML.png)
 
-Comparación y formato elegido
+*Comparación y formato elegido*
 * *JSON*:Ligero, fácil de leer y nativo para el intercambio de datos en aplicaciones web y APIs REST. En Python se procesa de forma directa con el módulo estándar json.
 * *YAML*: Muy limpio visualmente al apoyarse en la indentación y reducir puntuación, aunque un error de sangría puede pasar desapercibido fácilmente.
 * *XML*: Estructurado mediante etiquetas de apertura y cierre, útil para esquemas complejos o sistemas heredados, pero más extenso y pesado en sintaxis.
-* *Elección para el proyecto*:Se selecciona JSON porque facilita la lectura y escritura desde Python y encaja de forma natural con el diseño de la API REST del proyecto.
+* *Elección para el proyecto*: Se selecciona JSON porque facilita la lectura y escritura desde Python y encaja de forma natural con el diseño de la API REST del proyecto.
 
+---
 
 4. Funciones desarrolladas en *scr/gestion_datos.py*
 
-*cargar_dispositivos(ruta):* Verifica que el archivo exista, lo lee en codificación UTF-8, parsea el contenido con json.load() y valida que la estructura principal sea una lista de dispositivos.
+* *cargar_dispositivos(ruta):* Verifica que el archivo exista, lo lee en codificación UTF-8, parsea el contenido con json.load() y valida que la estructura principal sea una lista de dispositivos.
 
-*buscar_dispositivo(dispositivos, identificador):* Recorre la colección de dispositivos y devuelve el diccionario cuyo campo id coincide con identificador; si no encuentra coincidencias, retorna None.
+* *buscar_dispositivo(dispositivos, identificador):* Recorre la colección de dispositivos y devuelve el diccionario cuyo campo id coincide con identificador; si no encuentra coincidencias, retorna None.
 
-*validar_dispositivo(dispositivo):* Comprueba que el objeto sea un diccionario y que los campos obligatorios (nombre, tipo, ip y estado) existan, sean cadenas de texto (str) y contengan caracteres no vacíos.
+* *validar_dispositivo(dispositivo):* Comprueba que el objeto sea un diccionario y que los campos obligatorios (nombre, tipo, ip y estado) existan, sean cadenas de texto (str) y contengan caracteres no vacíos.
 
+---
 
 5. Pruebas unitarias en *tests/test_gestion_datos.py*
 
 Se implementaron 8 pruebas unitarias basadas en unittest (5 pruebas base y 3 pruebas adicionales):
 
-1. test_buscar_dispositivo_existente: Verifica la localización correcta de un dispositivo por su id.
+1. **test_buscar_dispositivo_existente:** Verifica la localización correcta de un dispositivo por su id.
 
-2. test_buscar_dispositivo_inexistente: Comprueba que buscar un id inexistente devuelve None.
+2. **test_buscar_dispositivo_inexistente:** Comprueba que buscar un id inexistente devuelve None.
 
-3. test_validar_dispositivo_correcto: Valida un diccionario completo con campos correctos (True).
+3. **test_validar_dispositivo_correcto:** Valida un diccionario completo con campos correctos (True).
 
-4. test_validar_dispositivo_incompleto: Revisa que falte algún campo obligatorio (False).
+4. **test_validar_dispositivo_incompleto:** Revisa que falte algún campo obligatorio (False).
 
-5. test_cargar_dispositivos: Prueba la carga de un archivo JSON temporal y valida cantidad y contenido.
+5. **test_cargar_dispositivos:** Prueba la carga de un archivo JSON temporal y valida cantidad y contenido.
 
-6. test_validar_dispositivo_nombre_vacio: Rechaza un nombre compuesto únicamente por espacios (False).
+6. **test_validar_dispositivo_nombre_vacio:** Rechaza un nombre compuesto únicamente por espacios (False).
 
-7. test_validar_dispositivo_ip_vacia: Rechaza una dirección IP vacía (False).
+7. **test_validar_dispositivo_ip_vacia:** Rechaza una dirección IP vacía (False).
 
-8. test_validar_dispositivo_tipo_campo_incorrecto: Rechaza un campo obligatorio con tipo de dato distinto a str (False).
+8. **test_validar_dispositivo_tipo_campo_incorrecto:** Rechaza un campo obligatorio con tipo de dato distinto a str (False).
 
-  
+---
+
 6. Comandos ejecutados y Resultados obtenidos
 
 python src/prueba_gestion.py
@@ -88,28 +95,29 @@ La prueba rápida en src/prueba_gestion.py cargó los 13 dispositivos desde data
 
 La suite de pruebas unitarias con unittest ejecutó las 8 pruebas sin fallos (Ran 8 tests ... OK).  
 
+---
 
-8. Conceptos fundamentales de API REST
+7. Conceptos fundamentales de API REST
    
-API: Interfaz que define cómo distintos componentes o aplicaciones se comunican y solicitan servicios o datos entre sí.
+* **API:** Interfaz que define cómo distintos componentes o aplicaciones se comunican y solicitan servicios o datos entre sí.
 
-Función en un sistema de software: Permite separar responsabilidades, reutilizar lógica y exponer datos o acciones de manera ordenada a otros módulos o clientes.
+* **Función en un sistema de software:** Permite separar responsabilidades, reutilizar lógica y exponer datos o acciones de manera ordenada a otros módulos o clientes.
 
-REST: Estilo arquitectónico para servicios web centrado en recursos accesibles mediante URLs y operaciones estándar del protocolo HTTP.
+* **REST:** Estilo arquitectónico para servicios web centrado en recursos accesibles mediante URLs y operaciones estándar del protocolo HTTP.
 
-Recurso: Elemento o entidad del dominio que se desea administrar y consultar (en este caso, los dispositivos de red).
+* **Recurso:** Elemento o entidad del dominio que se desea administrar y consultar (en este caso, los dispositivos de red).
 
-Endpoint: Ruta o URL específica combinada con un método HTTP donde se atienden las peticiones sobre un recurso.
+* **Endpoint:** Ruta o URL específica combinada con un método HTTP donde se atienden las peticiones sobre un recurso.
 
-Protocolo HTTP: Protocolo de comunicación cliente-servidor utilizado para transportar solicitudes y respuestas en la web.
+* **Protocolo HTTP:** Protocolo de comunicación cliente-servidor utilizado para transportar solicitudes y respuestas en la web.
 
-Solicitud vs. respuesta HTTP: La solicitud (request) es el mensaje que envía el cliente con la acción, ruta y posibles datos; la respuesta (response) es lo que devuelve el servidor con un código de estado y, normalmente, un cuerpo de datos.
+* **Solicitud vs. respuesta HTTP:** La solicitud (request) es el mensaje que envía el cliente con la acción, ruta y posibles datos; la respuesta (response) es lo que devuelve el servidor con un código de estado y, normalmente, un cuerpo de datos.
 
-Métodos HTTP (GET, POST, PUT, DELETE): GET consulta información, POST crea un nuevo recurso, PUT actualiza un recurso existente y DELETE elimina un recurso.
+* **Métodos HTTP (GET, POST, PUT, DELETE):** GET consulta información, POST crea un nuevo recurso, PUT actualiza un recurso existente y DELETE elimina un recurso.
 
-Códigos de estado HTTP: Códigos numéricos devueltos por el servidor para indicar el resultado de la operación (por ejemplo 200, 201, 400 o 404). 
+* **Códigos de estado HTTP:** Códigos numéricos devueltos por el servidor para indicar el resultado de la operación.
 
-Métodos HTTP aplicados al proyecto
+**Métodos HTTP aplicados al proyecto**
 
 | Método HTTP | Operación | Aplicación | 
 | ------ | -------- | ---------- | 
@@ -118,8 +126,9 @@ Métodos HTTP aplicados al proyecto
 | PUT | Actualizar | Modificar información de un dispositivo | 
 | DELETE | Eliminar | Eliminar un dispositivo | 
 
+---
 
-9. Diseño de endpoints (/api/dispositivos)
+8. Diseño de endpoints (/api/dispositivos)
 
 | Método | Endpoint | Qué recibe | Qué operación realiza | Qué respuesta se espera | Código HTTP |
 | ------ | -------- | ---------- | --------------------- | ----------------------- | ----------- |
@@ -128,6 +137,8 @@ Métodos HTTP aplicados al proyecto
 | POST | /api/dispositivos | Cuerpo JSON con datos del dispositivo (`nombre`, `tipo`, `ip`, `estado`, etc.) | Valida los campos obligatorios y agrega el nuevo dispositivo al inventario | Objeto JSON del dispositivo creado o detalle de validación | 201 Created / 400 Bad Request |
 | PUT | /api/dispositivos/1 | Parámetro `id` en la ruta y cuerpo JSON con campos actualizados | Localiza el dispositivo por `id`, valida los datos y actualiza su información | Objeto JSON del dispositivo actualizado o error si no existe / es inválido | 200 OK / 400 Bad Request / 404 Not Found |
 | DELETE | /api/dispositivos/1 | Parámetro `id` en la ruta | Busca el dispositivo por `id` y lo elimina del inventario | Confirmación de eliminación o mensaje de error si no existe | 200 OK / 404 Not Found |
+
+---
 
 9. Conclusiones
 
