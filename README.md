@@ -74,3 +74,21 @@ Esta práctica representa un avance en el desarrollo del proyecto integrador Sis
 En esta práctica se realizaron tres topologías de red en GNS3 con diferentes escenarios de conexión. Se desarrollaron scripts en Python para automatizar el acceso a los routers mediante Telnet, consultar el estado de sus interfaces, revisar su configuración y obtener las tablas de enrutamiento. También se realizaron pruebas de conectividad para comprobar el funcionamiento de las redes y verificar que los scripts ejecutaran correctamente las operaciones.
 
 ---
+## Práctica 7 - .
+
+**Fecha:** de diciembre de 2026 
+**Estado:** Completada.
+
+
+---
+## Práctica 8 - .
+
+**Fecha:**  de diciembre de 2026
+**Estado:** Completada.
+
+
+---
+## Práctica 9 - .
+
+**Fecha:**  de diciembre de 2026
+**Estado:** Completada.
