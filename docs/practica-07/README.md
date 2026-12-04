@@ -32,54 +32,15 @@ Representación de un dispositivo (Router1)
 
 **JSON**
 
-{
-
-   "id": 1,
-  
-   "nombre": "Router1",
-  
-   "tipo": "Router",
-  
-   "ip": "192.168.10.1",
-  
-   "estado": "Activo",
-  
-   "topologia": "Topologia 1"
-   
-}
+![JSON](evidencias/JSON.png)
 
 **YAML**
 
- id: 1
- 
- nombre: Router1
- 
- tipo: Router
- 
- ip: 192.168.10.1
- 
- estado: Activo
- 
- topologia: Topologia 1
- 
+![YAML](evidencias/YAML.png) 
 
 **XML**
 
- <dispositivo>
-  
-   <id>1</id>
-   
-   <nombre>Router1</nombre>
-   
-   <tipo>Router</tipo>
-   
-   <ip>192.168.10.1</ip>
-   
-   <estado>Activo</estado>
-   
-   <topologia>Topologia 1</topologia>
-   
- </dispositivo>
+ ![XML](evidencias/XML.png)
 
 Comparación y formato elegido
 * *JSON*:Ligero, fácil de leer y nativo para el intercambio de datos en aplicaciones web y APIs REST. En Python se procesa de forma directa con el módulo estándar json.
