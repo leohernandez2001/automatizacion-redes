@@ -17,14 +17,14 @@ Se recolectó la información de las tres topologías de red simuladas en GNS3, 
 | 3 | Cloud1 | Topología 1 | Cloud | N/A | Activo | Nodo de nube en GNS3 sin consola conectado a Router1 |
 | 4 | Router2 | Topología 2  | Router | 192.168.20.1 | Activo | Cisco IOSv Gi0/0 (192.168.20.1/24 hacia Switch1) y enlace a Cloud1 |
 | 5 | Switch1 | Topología 2 | Switch | Sin IP | Activo | Switch Ethernet entre Router2 y PC1 |
-| 6 | PC1 | Topología 2 | VPCS |  | Activo | |
-| 7 |  | Topología  |  |  | Activo | |
-| 8 |  | Topología  |  |  | Activo | |
-| 9 |  | Topología  |  |  | Activo | |
-| 10 |  | Topología  |  |  | Activo | |
-| 11 |  | Topología  |  |  | Activo | |
-| 12 |  | Topología  |  |  | Activo | |
-| 13 |  | Topología  |  |  | Activo | |
+| 6 | PC1 | Topología 2 | VPCS | 0.0.0.0 | Activo | Host VPCS  sin IP configurada conectado a Switch1 |
+| 7 | Cloud1 | Topología 2 | Cloud | N/A | Activo |Nodo de nube en GNS3 sin consola |
+| 8 | Router3 | Topología 3 | Router | 192.168.30.1 | Activo | Cisco IOSv Gi0/0 (192.168.30.1/24) y Gi0/1 (192.168.40.1/24) conectado a Cloud1, Switch1 y Switch2 |
+| 9 | Switch1 | Topología 3 | Switch | Sin IP | Activo | Switch Ethernet entre Router3 y PC1 |
+| 10 | Switch2 | Topología 3 | Switch | Sin IP | Activo | Switch Ethernet entre Router3 y PC2 |
+| 11 | PC1 | Topología 3 | VPCS | 0.0.0.0 | Activo | Host VPCS sin IP configurada conectado a Switch1 |
+| 12 | PC2 | Topología 3 | VPCS | 0.0.0.0 | Activo | Host VPCS sin IP configurada conectado a Switch2 |
+| 13 | Cloud1 | Topología 3 | Cloud | N/A | Activo | Nodo de nube en GNS3 sin consola |
 
 3. Exploración y comparación de formatos (JSON, YAML y XML)
 
