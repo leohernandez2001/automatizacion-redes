@@ -1,132 +1,136 @@
 [
-  {
-    "id": 1,
-    "nombre": "Router1",
-    "tipo": "Router",
-    "ip": "192.168.10.1",
-    "estado": "Activo",
-    "topologia": "Topologia 1",
-    "consola": "192.168.74.128:5009",
-    "descripcion": "Cisco IOSv 15.9(3)M6; Gi0/0 (192.168.10.1/30) hacia Router2 y Gi0/1 (192.168.83.10/24) hacia Cloud1"
-  },
-  {
-    "id": 2,
-    "nombre": "Router2-T1",
-    "tipo": "Router",
-    "ip": "192.168.10.2",
-    "estado": "Activo",
-    "topologia": "Topologia 1",
-    "consola": "192.168.74.128:5011",
-    "descripcion": "Cisco IOSv 15.9(3)M6 en Topologia 1; Gi0/0 (192.168.10.2/30) hacia Router1"
-  },
-  {
-    "id": 3,
-    "nombre": "Cloud1-T1",
-    "tipo": "Cloud",
-    "ip": "N/A",
-    "estado": "Activo",
-    "topologia": "Topologia 1",
-    "consola": "none",
-    "descripcion": "Nodo de nube en Topologia 1 sin consola asignada, conectado a Router1"
-  },
-  {
-    "id": 4,
-    "nombre": "Router2-T2",
-    "tipo": "Router",
-    "ip": "192.168.20.1",
-    "estado": "Activo",
-    "topologia": "Topologia 2",
-    "consola": "192.168.74.128:5003",
-    "descripcion": "Cisco IOSv 15.9(3)M6 en Topologia 2; Gi0/0 (192.168.20.1/24) hacia Switch1 y enlace a Cloud1"
-  },
-  {
-    "id": 5,
-    "nombre": "Switch1-T2",
-    "tipo": "Switch",
-    "ip": "Sin IP",
-    "estado": "Activo",
-    "topologia": "Topologia 2",
-    "consola": "none",
-    "descripcion": "Switch Ethernet en Topologia 2 conectando Router2 y PC1"
-  },
-  {
-    "id": 6,
-    "nombre": "PC1-T2",
-    "tipo": "VPCS",
-    "ip": "0.0.0.0",
-    "estado": "Activo",
-    "topologia": "Topologia 2",
-    "consola": "192.168.74.128:5006",
-    "descripcion": "Host VPCS en Topologia 2 (MAC 00:50:79:66:68:00) sin IP asignada, conectado a Switch1"
-  },
-  {
-    "id": 7,
-    "nombre": "Cloud1-T2",
-    "tipo": "Cloud",
-    "ip": "N/A",
-    "estado": "Activo",
-    "topologia": "Topologia 2",
-    "consola": "none",
-    "descripcion": "Nodo de nube en Topologia 2 sin consola asignada, conectado a Router2"
-  },
-  {
-    "id": 8,
-    "nombre": "Router3",
-    "tipo": "Router",
-    "ip": "192.168.30.1",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "N/A",
-    "descripcion": "Cisco IOSv 15.9(3)M6 (diagrama: CiscoIOSv15.9(3)M6-1); Gi0/0 (192.168.30.1/24) y Gi0/1 (192.168.40.1/24)"
-  },
-  {
-    "id": 9,
-    "nombre": "Switch1-T3",
-    "tipo": "Switch",
-    "ip": "Sin IP",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "none",
-    "descripcion": "Switch Ethernet en Topologia 3 conectando Router3 y PC1"
-  },
-  {
-    "id": 10,
-    "nombre": "Switch2-T3",
-    "tipo": "Switch",
-    "ip": "Sin IP",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "none",
-    "descripcion": "Switch Ethernet en Topologia 3 conectando Router3 y PC2"
-  },
-  {
-    "id": 11,
-    "nombre": "PC1-T3",
-    "tipo": "VPCS",
-    "ip": "0.0.0.0",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "N/A",
-    "descripcion": "Host VPCS en Topologia 3 (MAC 00:50:79:66:68:00) sin IP asignada, conectado a Switch1"
-  },
-  {
-    "id": 12,
-    "nombre": "PC2-T3",
-    "tipo": "VPCS",
-    "ip": "0.0.0.0",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "N/A",
-    "descripcion": "Host VPCS en Topologia 3 (MAC 00:50:79:66:68:01) sin IP asignada, conectado a Switch2"
-  },
-  {
-    "id": 13,
-    "nombre": "Cloud1-T3",
-    "tipo": "Cloud",
-    "ip": "N/A",
-    "estado": "Activo",
-    "topologia": "Topologia 3",
-    "consola": "none",
-    "descripcion": "Nodo de nube en Topologia 3 sin consola asignada, conectado a Router3"
-  }
+    {
+        "id": 1,
+        "nombre": "Router1",
+        "tipo": "Router",
+        "ip": "192.168.10.1",
+        "estado": "Activo",
+        "topologia": "Topologia 1",
+        "consola": "192.168.74.128:5009",
+        "descripcion": "Cisco IOSv 15.9(3)M6; Gi0/0 (192.168.10.1/30) hacia Router2 y Gi0/1 (192.168.83.10/24) hacia Cloud1"
+    },
+    {
+        "id": 2,
+        "nombre": "Router2-T1",
+        "tipo": "Router",
+        "ip": "192.168.10.2",
+        "estado": "Activo",
+        "topologia": "Topologia 1",
+        "consola": "192.168.74.128:5011",
+        "descripcion": "Cisco IOSv 15.9(3)M6 en Topologia 1; Gi0/0 (192.168.10.2/30) hacia Router1"
+    },
+    {
+        "id": 3,
+        "nombre": "Cloud1-T1",
+        "tipo": "Cloud",
+        "ip": "N/A",
+        "estado": "Activo",
+        "topologia": "Topologia 1",
+        "consola": "none",
+        "descripcion": "Nodo de nube en Topologia 1 sin consola asignada, conectado a Router1"
+    },
+    {
+        "id": 4,
+        "nombre": "Router2-T2",
+        "tipo": "Router",
+        "ip": "192.168.20.1",
+        "estado": "Activo",
+        "topologia": "Topologia 2",
+        "consola": "192.168.74.128:5003",
+        "descripcion": "Cisco IOSv 15.9(3)M6 en Topologia 2; Gi0/0 (192.168.20.1/24) hacia Switch1 y enlace a Cloud1"
+    },
+    {
+        "id": 6,
+        "nombre": "PC1-T2",
+        "tipo": "VPCS",
+        "ip": "0.0.0.0",
+        "estado": "Activo",
+        "topologia": "Topologia 2",
+        "consola": "192.168.74.128:5006",
+        "descripcion": "Host VPCS en Topologia 2 (MAC 00:50:79:66:68:00) sin IP asignada, conectado a Switch1"
+    },
+    {
+        "id": 7,
+        "nombre": "Cloud1-T2",
+        "tipo": "Cloud",
+        "ip": "N/A",
+        "estado": "Activo",
+        "topologia": "Topologia 2",
+        "consola": "none",
+        "descripcion": "Nodo de nube en Topologia 2 sin consola asignada, conectado a Router2"
+    },
+    {
+        "id": 8,
+        "nombre": "Router3",
+        "tipo": "Router",
+        "ip": "192.168.30.1",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "N/A",
+        "descripcion": "Cisco IOSv 15.9(3)M6 (diagrama: CiscoIOSv15.9(3)M6-1); Gi0/0 (192.168.30.1/24) y Gi0/1 (192.168.40.1/24)"
+    },
+    {
+        "id": 9,
+        "nombre": "Switch1-T3",
+        "tipo": "Switch",
+        "ip": "Sin IP",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "none",
+        "descripcion": "Switch Ethernet en Topologia 3 conectando Router3 y PC1"
+    },
+    {
+        "id": 10,
+        "nombre": "Switch2-T3",
+        "tipo": "Switch",
+        "ip": "Sin IP",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "none",
+        "descripcion": "Switch Ethernet en Topologia 3 conectando Router3 y PC2"
+    },
+    {
+        "id": 11,
+        "nombre": "PC1-T3",
+        "tipo": "VPCS",
+        "ip": "0.0.0.0",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "N/A",
+        "descripcion": "Host VPCS en Topologia 3 (MAC 00:50:79:66:68:00) sin IP asignada, conectado a Switch1"
+    },
+    {
+        "id": 12,
+        "nombre": "PC2-T3",
+        "tipo": "VPCS",
+        "ip": "0.0.0.0",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "N/A",
+        "descripcion": "Host VPCS en Topologia 3 (MAC 00:50:79:66:68:01) sin IP asignada, conectado a Switch2"
+    },
+    {
+        "id": 13,
+        "nombre": "Cloud1-T3",
+        "tipo": "Cloud",
+        "ip": "N/A",
+        "estado": "Activo",
+        "topologia": "Topologia 3",
+        "consola": "none",
+        "descripcion": "Nodo de nube en Topologia 3 sin consola asignada, conectado a Router3"
+    },
+    {
+        "nombre": "Router-R3",
+        "tipo": "Router",
+        "ip": "192.168.1.5",
+        "estado": "Activo",
+        "id": 14
+    },
+    {
+        "nombre": "Router-R3",
+        "tipo": "Router",
+        "ip": "192.168.1.5",
+        "estado": "Activo",
+        "id": 15
+    }
 ]
