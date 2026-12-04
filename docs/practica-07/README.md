@@ -15,9 +15,9 @@ Se recolectó la información de las tres topologías de red simuladas en GNS3, 
 | 1 | Router1 | Topología 1 | Router | 192.168.10.1 | Activo | Cisco IOSv Gi0/0 (192.168.10.1/30 hacia Router2), Gi0/1 (192.168.83.10/24 hacia Cloud1) |
 | 2 | Router2 | Topología 1 | Router | 192.168.10.2 | Activo | Cisco IOSv Gi0/0 (192.168.10.2/30 hacia Router1) |
 | 3 | Cloud1 | Topología 1 | Cloud | N/A | Activo | Nodo de nube en GNS3 sin consola conectado a Router1 |
-| 4 | Router2 | Topología  | Router | 192.168.20.1 | Activo | Cisco IOSv Gi0/0 (192.168.20.1/24 hacia Switch1) y enlace a Cloud1 |
-| 5 |  | Topología  |  |  | Activo | |
-| 6 |  | Topología  |  |  | Activo | |
+| 4 | Router2 | Topología 2  | Router | 192.168.20.1 | Activo | Cisco IOSv Gi0/0 (192.168.20.1/24 hacia Switch1) y enlace a Cloud1 |
+| 5 | Switch1 | Topología 2 | Switch | Sin IP | Activo | Switch Ethernet entre Router2 y PC1 |
+| 6 | PC1 | Topología 2 | VPCS |  | Activo | |
 | 7 |  | Topología  |  |  | Activo | |
 | 8 |  | Topología  |  |  | Activo | |
 | 9 |  | Topología  |  |  | Activo | |
