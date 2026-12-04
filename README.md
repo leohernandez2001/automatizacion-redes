@@ -79,7 +79,7 @@ En esta práctica se realizaron tres topologías de red en GNS3 con diferentes e
 ---
 ## Práctica 7 - .
 
-**Fecha:** 30 de noviembre de 2026  
+**Fecha:** 04 de diciembre de 2026  
 **Estado:** Completada.
 
 En esta práctica se estructuró en formato JSON **(data/dispositivos.json)** el inventario de los 13 dispositivos pertenecientes a tres topologías de red simuladas en GNS3, desarrollando en Python **(src/gestion_datos.py)** funciones para cargar, buscar y validar registros antes de integrarlos al sistema. Asimismo, se implementaron y ejecutaron 8 pruebas unitarias con unittest **(tests/test_gestion_datos.py)**, se compararon los formatos de intercambio de datos JSON, YAML y XML, y se diseñaron los endpoints principales de una API REST **(/api/dispositivos)** para la administración del inventario de red.
@@ -87,9 +87,10 @@ En esta práctica se estructuró en formato JSON **(data/dispositivos.json)** el
 ---
 ## Práctica 8 - .
 
-**Fecha:** 30 de noviembre de 2026  
+**Fecha:** 04 de diciembre de 2026  
 **Estado:** Completada
 
+En esta práctica se desarrolló una API REST en Python utilizando el framework **Flask (src/api/app.py)** para administrar el inventario de dispositivos de red almacenado en **(data/dispositivos.json)**. Se implementaron los endpoints principales **(/api/dispositivos)** y **(/api/dispositivos/<id>)** con las operaciones CRUD completas mediante los métodos HTTP **GET**, **POST**, **PUT** y **DELETE**, garantizando la validación de campos obligatorios, la persistencia de cambios en el archivo JSON y la reejecución exitosa de las pruebas unitarias con `unittest` **(tests/test_gestion_datos.py)**.
 
 ---
 ## Práctica 9 - .
