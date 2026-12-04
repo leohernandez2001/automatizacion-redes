@@ -13,7 +13,8 @@
 
 ---
 ## Práctica 01 – Preparación de la estación de automatización
-**Fecha:** 23 de septiembre de 2026
+
+**Fecha:** 23 de septiembre de 2026  
 **Estado:** Completada.
 
 * **Herramientas configuradas:** Python, Visual Studio Code, Git, GitHub, Postman, OpenConnect GUI, Docker, GNS3 GUI, GNS3 VM y VMware Workstation.
@@ -23,7 +24,8 @@
 ---
 
 ## Práctica 02 – Construcción de la red simulada en GNS3
-**Fecha:** 04 de octubre de 2026
+
+**Fecha:** 04 de octubre de 2026  
 **Estado:** Completada.
 
 * **Topología 1:** Creación de una red local básica con un switch Ethernet y dos computadoras virtuales, realizando asignación de direcciones IP y pruebas de conectividad exitosas mediante ping.
@@ -32,7 +34,8 @@
 
 ---
 ## Práctica 03 – Primer programa de Python para representar información de dispositivos
-**Fecha:** 16 de octubre de 2026
+
+**Fecha:** 16 de octubre de 2026  
 **Estado:** Completada.
 
 * Se desarrolló un programa en Python capaz de representar, estructurar y mostrar información técnica de los dispositivos de la infraestructura de red simulada utilizando variables, diccionarios, listas, ciclos, condiciones y funciones.
@@ -76,19 +79,20 @@ En esta práctica se realizaron tres topologías de red en GNS3 con diferentes e
 ---
 ## Práctica 7 - .
 
-**Fecha:** de diciembre de 2026 
+**Fecha:** 30 de noviembre de 2026  
 **Estado:** Completada.
 
+En esta práctica se estructuró en formato JSON **(data/dispositivos.json)** el inventario de los 13 dispositivos pertenecientes a tres topologías de red simuladas en GNS3, desarrollando en Python **(src/gestion_datos.py)** funciones para cargar, buscar y validar registros antes de integrarlos al sistema. Asimismo, se implementaron y ejecutaron 8 pruebas unitarias con unittest **(tests/test_gestion_datos.py)**, se compararon los formatos de intercambio de datos JSON, YAML y XML, y se diseñaron los endpoints principales de una API REST **(/api/dispositivos)** para la administración del inventario de red.
 
 ---
 ## Práctica 8 - .
 
-**Fecha:**  de diciembre de 2026
-**Estado:** Completada.
+**Fecha:** 30 de noviembre de 2026  
+**Estado:** Completada
 
 
 ---
 ## Práctica 9 - .
 
-**Fecha:**  de diciembre de 2026
+**Fecha:** 30 de noviembre de 2026  
 **Estado:** Completada.
