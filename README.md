@@ -95,5 +95,7 @@ En esta práctica se desarrolló una API REST en Python utilizando el framework 
 ---
 ## Práctica 9 - .
 
-**Fecha:** 30 de noviembre de 2026  
+**Fecha:** 05 de diciembre de 2026  
 **Estado:** Completada.
+
+En esta práctica se integró y validó el sistema de automatización mediante pruebas funcionales y de error sobre la API REST desarrollada con **Flask (src/api/app.py)**, que administra el inventario de dispositivos almacenado en **(data/dispositivos.json)**. Con **Postman** se creó la colección *Proyecto Integrador - Automatización de Redes* y se comprobaron los endpoints **(/api/dispositivos)** y **(/api/dispositivos/<id>)** con las operaciones **GET**, **POST**, **PUT** y **DELETE**, obteniendo los códigos **200 OK** y **201 Created**. Además, se verificó el manejo controlado de errores con respuestas en JSON y los códigos **404 Not Found**, **400 Bad Request** (datos incompletos y JSON inválido) y **405 Method Not Allowed**, y se documentaron los resultados en una tabla de pruebas clasificadas como exitosas. Las evidencias y el detalle de la práctica se encuentran en **(docs/practica-09/README.md)**.
